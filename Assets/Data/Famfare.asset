@@ -9,12 +9,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0fa99e4d78701904c90b2b377737d64f, type: 3}
-  m_Name: TestEnemy
-  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
-  enemyName: Test
-  description: 
-  enemyID: 0
-  hp: 0
-  initiative: 0
-  xpReward: 0
+  m_Script: {fileID: 11500000, guid: 2df575a09dba3bb4e9f18115fea54ae6, type: 3}
+  m_Name: Famfare
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  characterName: Famfare
+  level: 1
