@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55e5cf73ed5a18a4aa4ef835db88c33f, type: 3}
+  m_Name: RobGrotto
+  m_EditorClassIdentifier: Assembly-CSharp::LocationData
+  locationName: Rob's Grotto
+  locationID: 2
+  description: An Auspicious Chroma
+  mapPosition: {x: 0, y: 0}
+  connectedLocations:
+  - {fileID: 11400000, guid: 714040191c77a5748b11812a2c4c8e36, type: 2}
+  startNodeID: 1
+  dialogue:
+  - nodeID: 1
+    speaker: Rob
+    text: Get out!
+    choices:
+    - text: Okay.
+      nextNodeID: 2
+    - text: Prepare for death.
+      nextNodeID: 3
+    nextNodeID: 
+    encounterID: 
+    victoryNodeID: 
+  - nodeID: 2
+    speaker: Rob
+    text: Thank you. Have day!
+    choices: []
+    nextNodeID: 
+    encounterID: 
+    victoryNodeID: 
+  - nodeID: 3
+    speaker: Rob
+    text: '!!!!!'
+    choices: []
+    nextNodeID: 
+    encounterID: 1
+    victoryNodeID: 
+  encounters:
+  - encounterID: 1
+    enemies:
+    - {fileID: 11400000, guid: 7c68f912b52e24d4298babb00c4c35d6, type: 2}

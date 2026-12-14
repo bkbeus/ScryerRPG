@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f3f187d40d8a874d87e93f21d695d06, type: 3}
+  m_Name: Kevin
+  m_EditorClassIdentifier: Assembly-CSharp::EntityData
+  isPlayer: 1
+  entityName: kevin
+  sprite: {fileID: 21300000, guid: cb1adafcb1370334582504e3d33af7cd, type: 3}
+  MaxHp: 20
+  attack: 5
+  defense: 2
+  initiative: 5
+  critChance: 5
+  critMultiplier: 1.5
+  moves:
+  - moveName: Attack
+    category: 0
+    target: 0
+    power: 0
+    accuracy: 100
+    priority: 0
+    description: 
+  xpReward: 10
+  goldReward: 5
